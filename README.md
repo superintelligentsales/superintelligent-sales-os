@@ -8,7 +8,7 @@ Every skill follows one rule: **verified, not vibes.** When the evidence isn't t
 
 ## What's in the first release
 
-Nine skills, built for B2B sales managers and the reps they coach.
+Twelve skills, built for B2B sales managers, sales leaders and the reps they coach.
 
 | Skill | What it does | Try asking |
 |---|---|---|
@@ -20,7 +20,10 @@ Nine skills, built for B2B sales managers and the reps they coach.
 | **Action tracking** | Records coaching commitments and keeps what was agreed separate from what was actually done. | "What is open from last week's coaching?" |
 | **Coaching orchestrator** | Looks across your team and picks each rep's next coaching action. | "What should I coach across my team?" |
 | **Meeting rhythm analysis** | Reads your calendar and shows where your week goes, how 1:1 time is spread across reps, and which meetings are missing. | "Analyze my calendar" |
+| **Weekly 1:1 prep** | Prepares you for one rep's weekly 60-minute 1:1 from the evidence you have, with an agenda and the follow-up to send by the next day. | "Prep my 1:1 with this rep" |
 | **Forecast triangulation** | Builds your team forecast as a range by comparing three methods (rep commit, stage-weighted pipeline, historical run rate) and treats the gap between them as the warning sign. | "Is my commit real?" |
+| **Deal review** | Scores one deal from its call transcripts against SPICED or MEDDPICC, with a buyer quote behind every point, the gaps that put the deal at risk, and the questions to ask on the next call. | "Is this deal real?" |
+| **Funnel check** | Calculates each stage's conversion rate from your own numbers, compares it with cited benchmarks, and ranks the top three revenue issues in dollars. | "Where is my funnel leaking?" |
 
 ## Install
 
@@ -40,7 +43,7 @@ claude plugin marketplace add superintelligentsales/superintelligent-sales-os
 claude plugin install superintelligent-sales-os@superintelligent-sales
 ```
 
-To check that it worked, run `claude plugin details superintelligent-sales-os`. The list should show `Skills (9)`.
+To check that it worked, run `claude plugin details superintelligent-sales-os`. The list should show `Skills (12)`.
 
 ### Claude.ai and Claude Cowork
 
@@ -59,7 +62,7 @@ You can also call a skill by name, for example `/superintelligent-sales-os:task-
 ## How it's organized
 
 ```
-skills/       the installable skills, grouped by layer (rep, manager) and suite
+skills/       the installable skills, grouped by layer (rep, manager, leader) and suite
 context/      the template your onboarding answers are saved to
 docs/         the methodology behind the skills (TASK, the five-step coaching conversation, the operating rhythm, forecast triangulation)
 ```
