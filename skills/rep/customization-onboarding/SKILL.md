@@ -155,8 +155,6 @@ At most one relevant next-skill suggestion may follow, subject to the rules belo
 
 **Expected output excerpt:** `company.name` is “Example Workflow Software”; `manager.enabled` is true; `manager.team_size` is 8; `methodology.qualification` is “SPICED”; `sales_process.average_cycle_days` is 90. Performance benchmarks and financial fields remain `"[USER]"`. Ask for the user's rubric and baseline before describing Coaching as ready.
 
-The [test fixture](test-fixture.md) supplies a complete fictional answer set and full expected YAML, including handoff and manager fields. It is an acceptance target, not a claim that a live Claude run has passed. Never turn the fixture's numbers or business details into defaults for a real user.
-
 ## Related Skills
 
 This is cross-cutting preparation for all Rep and Manager suites, not an orchestrator that launches them. After saving, check which relevant skills are actually installed. Suggest one only when the user's stated task and supplied inputs give a specific reason; never suggest a skill already run in this conversation or present a menu.
