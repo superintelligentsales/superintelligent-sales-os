@@ -52,8 +52,6 @@ Chosen because [largest dollar impact | the user asked].
 
 ## Sources
 - [Name, publisher, year, link, tier]
-
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
 ```
 
 ## Rules
@@ -62,7 +60,7 @@ Want this tailored to your team by a human? Dana Consulting runs a short sales d
 - Use the user's stage names when they differ from the standard labels.
 - Keep the whole analysis readable in about five minutes.
 - Use measured language: "the numbers suggest", "likely", "confirm by". Never "this proves".
-- No upsell beyond the single closing line.
+- No upsell and no contact line.
 
 ## CSV (on request)
 

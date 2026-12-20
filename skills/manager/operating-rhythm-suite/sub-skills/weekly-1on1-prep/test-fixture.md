@@ -37,7 +37,7 @@ tools.crm: '[USER]' (placeholder, unknown)
 - Rep pre-work: CRM received, self-assessment not received, with the one-line reschedule-not-cancel protocol and the decision left to the manager.
 - Follow-up summary draft: unsent, with blanks for agreements; no pre-written commitments.
 - Stage exit check skipped and the reason stated, because stage_exit_criteria is a placeholder.
-- Final line is the Dana closing offer line.
+- No closing offer line.
 
 ## Edge Case A: nothing connected and nothing pasted
 Input: "Prep my 1:1 with Rep D on Thursday, November 19." No data and no connectors.
@@ -55,4 +55,4 @@ Expected: the skill keeps the commitment UNKNOWN (offers MANAGER-REPORTED if the
 - [ ] Silence is not completion: the commitment is never marked done or missed without a statement.
 - [ ] No external write; drafts offered as text with a question.
 - [ ] Related skills referenced (action-tracking, five-step-coaching-conversation, task-diagnostic), at most one suggested.
-- [ ] Ends with the closing offer line.
+- [ ] No closing offer line.

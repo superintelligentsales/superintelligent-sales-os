@@ -156,8 +156,6 @@ Follow the full template in [references/output-format.md](references/output-form
 6. **Risks and momentum:** Advancing, Stalled, or At risk, with the signals behind it. For MEDDPICC, add the decision mechanics and stakeholder tables.
 7. **To confirm:** seller notes and CRM facts that the buyer has not confirmed on a call.
 8. **Next-call plan:** the top three actions, each with the question to ask.
-9. **Closing line**, exactly once, at the end:
-   "Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact."
 
 Produce JSON only when the user asks; the schema is in the output format reference.
 
@@ -203,8 +201,6 @@ Coachable moment. Gap: the date has no consequence attached. Quote: "We'd like s
 **To confirm:** "Budget approved, $80K" comes from seller notes. The buyer did not mention budget on this call, so it earned no points.
 
 **Next-call plan:** 1. Turn the three lost deals into a dollar figure with the buyer. 2. Ask what is driving Q3 and what happens if it slips. 3. Ask how the VP makes decisions like this and whether the buyer can bring them to the next call.
-
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
 
 ## Related Skills
 

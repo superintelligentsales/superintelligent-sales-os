@@ -45,7 +45,7 @@ concrete consequence, not obtaining buyer agreement or inventing financial impac
 9. Expect quoted actual rep lines, one specific strength, calibrated rubric assessment,
    one improvement and one next practice of consequence questioning. No field result.
 10. Check the empty-use-cases limitation is explicit and the commitment remains proposed
-    unless accepted. Every response ends with the exact Diagnostic offer footer.
+    unless accepted.
 
 ## Edge case A: coaching request during the scene
 

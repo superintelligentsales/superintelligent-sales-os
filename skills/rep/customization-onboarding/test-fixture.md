@@ -163,8 +163,6 @@ Expected receipt:
 - **What remains:** rubric and performance baseline are needed before diagnosing a rep. Tools, libraries, commercial inputs and benchmarks remain unresolved. The buying trigger and voice examples stay in this receipt. Coaching is not ready for diagnosis; no forecast follows from absent conversion data. The human confirms accuracy and reviews future outputs: this is the first 80%, not final judgment.
 - **Where to find results:** the private working copy's `context/user-context.yaml`, saved and read back. No next-skill suggestion: none is installed in this environment.
 
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
-
 ## Quality Criteria
 
 - [ ] Required SKILL.md sections and frontmatter are present; body is 1,500–3,500 words and fewer than 500 lines.
@@ -177,7 +175,7 @@ Want this tailored to your team by a human? Dana Consulting runs a short sales d
 - [ ] Existing user context and extension keys survive an update; conflicting values need resolution.
 - [ ] No web scrape, integration setup, source-system write, external send or public-context commit occurs.
 - [ ] Saved content passes YAML parsing and value readback, or the receipt accurately states the failure.
-- [ ] Final user-facing output ends with exactly: Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
+- [ ] Output contains no promotional or contact line.
 
 ## Edge Cases
 

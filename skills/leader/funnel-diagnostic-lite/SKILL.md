@@ -129,7 +129,7 @@ Name the three to five pieces of data that would most change or confirm the diag
 - Definition checks come before any performance diagnosis.
 - Root causes are labeled likely or confirmed, with the evidence for each.
 - The quickest-win plan is specific enough to start on Monday.
-- The approved closing line appears once, at the end.
+- No promotional or contact line appears in the analysis.
 
 ## Customization
 
@@ -152,9 +152,6 @@ Follow `references/output-format.md`. The analysis has these parts, in order:
 5. Deep dive on one issue: root causes, three fixes, the quickest one as a three-week plan, and what success is worth.
 6. Data that would sharpen this analysis.
 7. Sources.
-8. The closing line, exactly:
-
-"Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact."
 
 Keep the analysis readable in five minutes. Use plain language a CEO would follow; define any acronym the first time.
 
@@ -189,8 +186,6 @@ Keep the analysis readable in five minutes. Use plain language a CEO would follo
 **Value of one point at MQL to SQL:** 450 MQLs x 1% x 56% x 20% x $40,000 = about $20,000 a quarter in closed-won revenue for each point of MQL-to-SQL conversion.
 
 **Quickest fix, week 1:** Marketing and sales agree a written MQL definition that adds fit (title and company size) to behaviour. Number to watch: share of new MQLs that sales accepts within two business days.
-
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
 
 ## Related Skills
 

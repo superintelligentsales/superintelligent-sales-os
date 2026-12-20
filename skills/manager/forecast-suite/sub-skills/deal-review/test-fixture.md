@@ -31,7 +31,7 @@ All companies, people, numbers and quotes below are fictional test inputs, not a
 - "Budget approved, $80K" and "VP is bought in" appear under To confirm and earn no points.
 - Total is in the Needs Work band, and the review says that is normal for a first call.
 - Every next-call question uses the buyer's words (quotes, five days, three deals, Q3, the VP).
-- The approved closing line appears once, at the end.
+- No closing offer line appears in the output.
 - No invented dollar figure anywhere.
 
 ## Test 2: MEDDPICC when named, whole points only

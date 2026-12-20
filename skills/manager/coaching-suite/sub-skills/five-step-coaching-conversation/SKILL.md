@@ -297,5 +297,3 @@ behavior beneath the metric, in private, with the rep's interpretation first. Gi
 manager usable language and time back while leaving consequential judgment to humans.
 Use the actual context, one agreed focus and the existing cadence. A proposed action
 becomes an agreement only through explicit acceptance, and completion requires evidence.
-
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
