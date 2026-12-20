@@ -1,5 +1,6 @@
 {
   "name": "superintelligent-sales-os",
+  "displayName": "Superintelligent Sales OS",
   "version": "0.1.0",
   "description": "Open-source sales operating system: customization onboarding plus manager coaching, operating rhythm and forecast skills grounded in the TASK diagnostic, an evidence-based SPICED and MEDDPICC deal review, and a cited-benchmark funnel check.",
   "author": {
@@ -8,6 +9,17 @@
   },
   "repository": "https://github.com/superintelligentsales/superintelligent-sales-os",
   "license": "MIT",
+  "documentationUrl": "https://github.com/superintelligentsales/superintelligent-sales-os#readme",
+  "keywords": [
+    "sales",
+    "sales coaching",
+    "sales management",
+    "forecasting",
+    "SPICED",
+    "MEDDPICC",
+    "pipeline",
+    "one-on-one meetings"
+  ],
   "skills": [
     "./skills/rep/customization-onboarding",
     "./skills/manager/coaching-suite/sub-skills/task-diagnostic",
