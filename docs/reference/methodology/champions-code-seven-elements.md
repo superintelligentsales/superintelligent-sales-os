@@ -148,7 +148,7 @@ Synthesized from:
 - Manager Mastery Bootcamp doc, Session 1 Block 2 (canonical 7-element framing, the Champion's Code Assessment) — co-developed by Todd Gaebelein and Victor Adefuye
 - Manager Mastery Bootcamp doc, Module 4 (Building High-Performance Culture with The Champion's Code — operational depth on each element + AI tool mapping)
 - Michelle Vazzana, *Crushing Quota* (2018) — research foundation on activity vs. skill coaching impact
-- DAT Manager Workshop — 1:1 Meetings deck (Three Principles of Coaching as the operational layer of Element 3)
+- Client A Manager Workshop — 1:1 Meetings deck (Three Principles of Coaching as the operational layer of Element 3)
 
 Authored by Victor Adefuye and Todd Gaebelein, 2024 — April 2026.
 

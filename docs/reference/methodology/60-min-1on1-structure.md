@@ -162,7 +162,7 @@ This is why the 1:1 is sacred. It is not "an hour for the rep" — it is the ope
 Synthesized from:
 - "A Comprehensive Brief on My Ideas on Sales Management" Section X (The Sacred 60-Minute One-on-One)
 - "Deep Dive: Forecasting & Operating Rhythm" Section 2.4 (operational additions — cancellation protocol, vacation coverage, skip-level coaching, documentation discipline)
-- DAT Manager Workshop — 1:1 Meetings deck (April 2024 / August 2025) — six objectives, research backing, agenda detail, quarterly emphasis overlay
-- DAT Manager Skills Coaching Session #2 transcript (April 2024) — specific positive reinforcement technique, autonomy/accountability link
+- Client A Manager Workshop — 1:1 Meetings deck (April 2024 / August 2025) — six objectives, research backing, agenda detail, quarterly emphasis overlay
+- Client A Manager Skills Coaching Session #2 transcript (April 2024) — specific positive reinforcement technique, autonomy/accountability link
 
 Authored by Victor Adefuye, April 2024 — April 2026.

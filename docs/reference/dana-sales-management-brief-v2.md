@@ -741,7 +741,7 @@ A sales manager who runs my operating rhythm, applies SPICED rigorously, coaches
 
 ## What Changed in v2 (April 26, 2026)
 
-This revision incorporates findings from a manager-methodology triple-check session against canonical source material (Manager Mastery Bootcamp doc co-developed with Todd Gaebelein; Rockefeller Rhythm Gamma deck and companion Drive doc; DAT Manager Workshop deck and live training transcripts; LP TASK Manager Measurement Framework xlsx; Data-Driven Coaching PDF May 2025).
+This revision incorporates findings from a manager-methodology triple-check session against canonical source material (Manager Mastery Bootcamp doc co-developed with Todd Gaebelein; Rockefeller Rhythm Gamma deck and companion Drive doc; Client A Manager Workshop deck and live training transcripts; Client E TASK Manager Measurement Framework xlsx; Data-Driven Coaching PDF May 2025).
 
 **Section III** — Activity-coaching statistic corrected from "approximately 22%" to Vazzana's primary research finding: 24% of quota variance from activity coaching vs. 2% from skill coaching. Reframed as "twelve times the leverage" for clarity. Added explicit reference to "clarity of task" as the canonical primary motivator.
 
