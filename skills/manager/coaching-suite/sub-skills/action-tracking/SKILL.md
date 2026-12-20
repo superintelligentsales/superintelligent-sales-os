@@ -238,8 +238,7 @@ For a review, use this order:
    want me to add this, and where?" Never state that anything was written.
 
 For a new commitment, return the recorded row, any missing field as one question, and
-the receipt. Every user-facing output, including short replies and refusals, ends with
-the closing offer line below as its final line.
+the receipt.
 
 ## Examples
 
@@ -313,5 +312,3 @@ says where it came from. Keep the agreement and the observation apart. Acknowled
 was done before discussing what was not. Ask before assuming, and diagnose before
 rewriting a missed commitment. One development commitment per rep, one owner and one
 date per action, and the manager's existing rhythm for every review.
-
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.

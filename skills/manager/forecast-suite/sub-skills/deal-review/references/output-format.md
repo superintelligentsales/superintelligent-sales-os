@@ -59,8 +59,6 @@ Next call: "[question the seller can say as written]"
 1. **[Action]**: why it matters for this deal. Ask: "[question]"
 2. ...
 3. ...
-
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
 ```
 
 **Headline verdict examples:**

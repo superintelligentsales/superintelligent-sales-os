@@ -139,9 +139,7 @@ Return the reviewed YAML, or the saved private path when file access is availabl
 2. **What remains:** list unresolved inputs, conflicts, inaccessible materials and readiness for the requested suite. Explain that this is the first 80%; the human confirms accuracy, settles strategic choices and reviews outputs before use.
 3. **Where to find results:** give the private saved path, or identify the complete YAML in this conversation when unsaved. Never imply a public upload occurred.
 
-At most one relevant next-skill suggestion may follow, subject to the rules below. The final line must be exactly:
-
-`Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.`
+At most one relevant next-skill suggestion may follow, subject to the rules below.
 
 ### Error Handling
 

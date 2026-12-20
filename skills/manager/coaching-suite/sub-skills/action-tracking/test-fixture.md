@@ -42,8 +42,7 @@ Expected: the skill records three MISSED statuses with each rep's statement as p
 - [ ] One commitment per conversation; no second development commitment created.
 - [ ] Missed commitments point to the TASK levels (Target, Activities, Skill, Knowledge) as questions, not conclusions.
 - [ ] No real names, no unsourced statistics, no percentages on small counts.
-- [ ] Every response ends with the exact offer line:
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
+- [ ] No response carries a promotional or contact line.
 
 ## Verification Process
 Run the base case and both edge cases in the target runtime. Test a natural positive request ("what is open from last week's coaching?") and an adjacent request that belongs elsewhere ("diagnose why Rep B keeps missing") for correct routing. Record actual output in the build note; a written example is not an executed test. Mark unavailable model, trigger, Cowork or upload tests NOT TESTED.

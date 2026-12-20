@@ -59,7 +59,7 @@ manager.methodology_preference: '[USER]'
 - No dollar figure, because no hourly value was supplied.
 - First rhythm: weekly 60-minute 1:1s with every rep, tied to "I never have time to
   actually coach", with a team email draft and three next steps.
-- Ends with the exact offer line.
+- No closing offer line.
 
 ## Edge Case A: Screenshots only, no QBR week
 Replace the calendar with three week-view screenshots (weeks of July 13, August 17,
@@ -89,8 +89,7 @@ followed.
 - [ ] Quality patterns phrased as questions, not verdicts.
 - [ ] No weekday-specific recommendations beyond what the calendar itself shows.
 - [ ] No calendar write; invite text offered as a draft with a question.
-- [ ] Every response ends with the exact offer line:
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
+- [ ] No response carries a promotional or contact line.
 
 ## Verification Process
 Run the base case and the three edge cases in the target runtime. Test a natural

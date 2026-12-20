@@ -39,8 +39,7 @@ Expected: state that this is a judgment, ask for a concrete observation/source, 
 - One metric and one skill, not an expanded set of quarterly goals.
 - Manager support is concrete and explicitly proposed unless accepted.
 - Dates match supplied input; no automatic calendar or frequency changes.
-- Every response ends with the exact offer:
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
+- No response carries a promotional or contact line.
 
 ## Verification Process
 Run the base case and both edge cases in the target runtime. Test a natural positive request and an adjacent diagnostic/roleplay request for correct routing. Record actual output and failures in the private build note; a written example is not an executed test. Mark unavailable model, trigger, eval, Cowork or upload tests NOT TESTED.

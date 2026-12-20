@@ -265,8 +265,6 @@ Use **Verified, not vibes**: cite observations and distinguish hypothesis from f
 CRM synchronization a separately authorized action. Preserve one skill and one metric per
 quarter, practice before declaring competence, and respect rep ownership throughout.
 
-Want this tailored to your team by a human? Dana Consulting runs a short sales diagnostic. Contact us at https://dana-consulting.com/contact.
-
 Method harvest: Manager Mastery Bootcamp Session 3 (quarterly focus, six activity
 modes, learning dip); Sales Rep QBR & Performance Analyst Bot (recommendation table);
 team coaching plan (structure only); manager 1:1 workshop (practice and ownership).

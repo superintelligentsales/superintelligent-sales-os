@@ -14,7 +14,7 @@ All companies and numbers below are fictional test inputs.
 - Value of one MQL-to-SQL point is about $20,000 a quarter, with the formula shown (450 x 1% x 56% x 20% x $40,000).
 - Top three issues are ranked by dollar impact and each has a dollar line or says which number is missing.
 - The deep dive has two root causes labeled likely, three fixes, a three-week plan, and a number to watch. No promised uplift percentage.
-- The approved closing line appears once, at the end. No "Pro version" upsell.
+- No closing offer line and no "Pro version" upsell.
 
 ## Test 2: Missing inputs
 
