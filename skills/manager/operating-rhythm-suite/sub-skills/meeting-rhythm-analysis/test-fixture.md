@@ -1,7 +1,7 @@
 # Test Fixture: meeting-rhythm-analysis
 
 All people, companies, email domains and dates are fictional. No real client data is
-needed. The calendar for the base case is test-calendar.ics in this folder.
+needed. The calendar for the base case is in test-calendar.md in this folder (copy the block into a file named test-calendar.ics).
 
 ## Test Scenario
 Manager M, at a fictional mid-size software company, uploads a 13-week calendar export
@@ -9,7 +9,7 @@ and the quick context questionnaire, and asks: "Analyze my calendar. Am I runnin
 right meetings?"
 
 ## Test Inputs
-- Calendar: test-calendar.ics (ICS, America/New_York), July 6 to October 2, 2026.
+- Calendar: test-calendar.md (ICS text, America/New_York), July 6 to October 2, 2026.
   Mostly recurring series stored as RRULEs, one cancelled 1:1 occurrence (Rep D,
   August 18), one all-day out-of-office event (September 4), one 4-hour "Q3 Planning"
   on August 4.
