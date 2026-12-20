@@ -170,8 +170,8 @@ The mistake to avoid is collapsing the structure under time pressure. If only 5 
 
 Synthesized from:
 - "A Comprehensive Brief on My Ideas on Sales Management" Section III (Behavior Change as the Manager's Mission — Motivational Interviewing in Sales Coaching) and Section IX (Call Coaching Excellence) — the macro five-step structure
-- DAT Manager Workshop — 1:1 Meetings deck "Impactful Coaching: Autonomy & Mastery" slide — the deeper-probe questioning sequence
-- DAT Manager Skills Coaching Session #2 transcript (April 2024) — Rosa Yupari demonstrating the Autonomy & Mastery protocol live with Chris and David, including the "process over outcome" and "specific positive reinforcement" principles
+- Client A Manager Workshop — 1:1 Meetings deck "Impactful Coaching: Autonomy & Mastery" slide — the deeper-probe questioning sequence
+- Client A Manager Skills Coaching Session #2 transcript (April 2024) — a client sales leader demonstrating the Autonomy & Mastery protocol live with two reps, including the "process over outcome" and "specific positive reinforcement" principles
 - The Rockefeller Rhythm deck — the Diagnose & Treat principle (group meetings diagnose; triggered 1:1s treat) and the Reframe variation drawn from Challenger sales methodology
 
 Draws from Miller & Rollnick's clinical motivational interviewing principles. Authored by Victor Adefuye, April 2024 — April 2026.

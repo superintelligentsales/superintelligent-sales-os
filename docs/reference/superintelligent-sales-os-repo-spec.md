@@ -33,7 +33,7 @@ A public GitHub repository at **`superintelligentsales/os`** (decision locked �
 - **Two voice agents** (Rachel, Sage) running on ElevenLabs for paid-tier discovery and change management
 - **Multiple intake forms** (Google Forms) for SMB Diagnostic and Outreach Build
 - **Champion's Code Culture Assessments** (free Quick Assessment + paid Comprehensive Diagnostic)
-- **Multiple kickoff decks, methodology slides, case studies** (CirrusLED, DAT, CEATI, Element451, Caregility live)
+- **Multiple kickoff decks, methodology slides, case studies** (Client C, Client A, Client D, Client H, Client B live)
 
 The launch payload is real. The work is consolidation, structuring, and porting.
 
@@ -424,9 +424,9 @@ The `methodology/` folder is the canonical reference set every skill points to. 
 | `champions-code-seven-elements.md` | Champion's Code canonical doc + Manager Mastery Bootcamp Session 1 | Seven elements (canonical): Fielding the Right Team, Know Your Numbers, Coaching, Practice, Collaboration, Continuous Learning, Celebration + Leadership Foundation |
 | `core-six-manager-responsibilities.md` | Management brief Section II | Qualification, Deal Mgmt, Coaching, Territory, Account, Skill Development |
 | `three-principles-secure-attachment.md` | Management brief Section IV | Availability, non-interference, unconditional positive regard |
-| `task-coaching-diagnostic.md` | Management brief Section IX (v2) + LP TASK xlsx + Data-Driven Coaching PDF | Target Result / Activities (Key Sales Moments) / Skill (Practiced + Quality) / Knowledge (3 P's) — replaces REKS as the canonical Dana measurement framework |
+| `task-coaching-diagnostic.md` | Management brief Section IX (v2) + Client E TASK xlsx + Data-Driven Coaching PDF | Target Result / Activities (Key Sales Moments) / Skill (Practiced + Quality) / Knowledge (3 P's) — replaces REKS as the canonical Dana measurement framework |
 | `managing-to-metrics-library.md` | Data-Driven Coaching PDF May 2025 | 16 metric cards (Pipeline / Activity / Conversion / Deal Quality categories) each mapped to TASK level + Champion's Code element |
-| `five-step-coaching-conversation.md` | Management brief Section III + IX (v2) + DAT Manager Workshop deck | Dual-layer: MI macro (Open / Share data / Diagnose / Co-create / Commit) + Autonomy & Mastery micro (5 questions used inside Steps 3-4) + Reframe variant |
+| `five-step-coaching-conversation.md` | Management brief Section III + IX (v2) + Client A Manager Workshop deck | Dual-layer: MI macro (Open / Share data / Diagnose / Co-create / Commit) + Autonomy & Mastery micro (5 questions used inside Steps 3-4) + Reframe variant |
 | `60-min-1on1-structure.md` | Management brief Section X (v2) | Sacred 60-min 1:1 with Six Objectives, monthly topic rotation, quarterly emphasis overlay, cancellation protocol |
 | `forecast-triangulation-method.md` | Forecasting deep dive Section 1.3 | Bottom-up commit + stage-weighted pipeline + historical run-rate |
 | `bi-monthly-forecast-cadence.md` | Forecasting deep dive Section 1.4 | The contrarian position — why weekly forecast calls fail; BOM 90-min + Mid-Month 45-min |
@@ -446,7 +446,7 @@ The `methodology/` folder is the canonical reference set every skill points to. 
 **Recommendation:** Full methodology in repo, public.
 
 - Yes, this means competitors can clone it. But the methodology has been public-adjacent for years (white paper on Beehiiv, Champion's Code on Substack, management brief widely shared).
-- The moat isn't the *content* — it's Dana's consulting judgment in applying it. The Caregility, CirrusLED, DAT case studies prove that.
+- The moat isn't the *content* — it's Dana's consulting judgment in applying it. The Client B, Client C, Client A case studies prove that.
 - gstack made everything public and the moat was Tan's distribution. Dana's analog: vertical credibility + active consulting practice + integrated diagnostic workflow.
 
 ### The build guides (G1-G6)
@@ -611,7 +611,7 @@ Manager Layer is now phased across v1.0 / v1.1 / v1.2 to ship the highest-levera
 - Manager Layer v1.1 (5 skills — Bots #1, #6, #7, #8 + Friday Skill Workshop): 9-13 hours
 - Adoption Layer (5 skills): 10 hours
 - Articles 2-10: 27-45 hours
-- Caregility case study: 1-2 hours
+- Client B case study: 1-2 hours
 - **v1.1 total: ~47-70 hours**
 
 **v1.2 additions (~3 months post-launch, Q4 2026):**
@@ -911,7 +911,7 @@ The README is the single most important file in the repo — it does the work of
 
 ## Proof Points
 
-[CirrusLED, DAT, CEATI, Element 451, Caregility]
+[Client C, Client A, Client D, Client H, Client B]
 
 ## About Dana Consulting
 

@@ -139,8 +139,8 @@ TASK replaces REKS (Results / Efforts / Knowledge / Skills) in the Dana methodol
 ## Source attribution
 
 Synthesized from:
-- TASK Manager Measurement Framework (LP Exercise, Dana Consulting)
-- "Data-Driven Coaching WGLL — LivePerson" deck (March 2024) — defined the TASK framework, the volume/revenue dichotomy, the 3 P's of Knowledge (Process / Product / Prospect), and the diagnostic decision tree
+- TASK Manager Measurement Framework (Client E exercise, Dana Consulting)
+- "Data-Driven Coaching WGLL — Client E" deck (March 2024) — defined the TASK framework, the volume/revenue dichotomy, the 3 P's of Knowledge (Process / Product / Prospect), and the diagnostic decision tree
 - "Data-Driven Coaching" PDF (May 2025) — completed the WIP deck's TODO with the TASK & Leading Indicators table and the Managing-to-Metrics diagnostic library
 - "A Comprehensive Brief on My Ideas on Sales Management" Section IX (Call Coaching Excellence)
 

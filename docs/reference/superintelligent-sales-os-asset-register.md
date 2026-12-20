@@ -182,8 +182,8 @@ These stay in Dana's private skills directory:
 
 | Asset | Surface | Tier | Status | Notes |
 |---|---|---|---|---|
-| Rachel (sales process interviewer) | ElevenLabs voice agent at `salesmap.danaconsulting.com` | 🔒 Paid only | Operational | Used in Caregility engagement |
-| Sage (change management interviewer) | ElevenLabs voice agent | 🔒 Paid only | Operational | Used in Caregility engagement |
+| Rachel (sales process interviewer) | ElevenLabs voice agent at `salesmap.danaconsulting.com` | 🔒 Paid only | Operational | Used in Client B engagement |
+| Sage (change management interviewer) | ElevenLabs voice agent | 🔒 Paid only | Operational | Used in Client B engagement |
 | Dana SMB Diagnostic — Complete AI Opportunity Questionnaire | Google Form | Free | ⚠️ Needs port | Drive ID: `1x_fG_9JDrhpB9COUA09NYX1ti23kQhLp_94nZ8Fjxyg`. Becomes part of `setup-sales-os-context` skill. |
 | Dana SMB Diagnostic — Outreach Build Intake | Google Form | Free | ⚠️ Needs port | Drive ID: `1Wo7IPTQH3hw6kHqZuN1WyjvcXFHTpjFaE9SsKT2BxLU`. Variant intake. |
 | Champion's Code Quick Assessment | TBD interactive surface | Free | 🆕 New build | Free version of A5 |
@@ -210,18 +210,18 @@ These ship as plain markdown reference files in `methodology/`. The Manager Laye
 | **Deep Dive: Forecasting & Operating Rhythm** (canonical companion) | Pasted in conversation April 2026; needs Drive home | ⚠️ Needs port | Source for: `forecast-triangulation-method.md`, `bi-monthly-forecast-cadence.md`, expanded `operating-rhythm.md` |
 | The Rockefeller Rhythm Gamma deck | `https://gamma.app/docs/...mgpwusu49oau5yk` | Source asset | Source for: Three Pillars, Diagnose & Treat, Pipeline Theater vs. Surgery, Reframe — fed into `operating-rhythm.md` (v1.1) |
 | Sales Meeting Cadence Framework Drive doc | `1Jbduxtybpo6mbgntnkMHGw0bNpleks15Ik2-AsGh4WQ` | Source asset | Comprehensive Rockefeller cadence; full agenda templates — primary source for `operating-rhythm.md` (v1.1) |
-| DAT Manager Workshop — 1:1 Meetings deck | `1ZhDvBEFXtrvsOnLryMEWeFsEcsyeikDh1k8KuXgfkas` | Source asset | Six 1:1 Objectives, Three Principles, Autonomy & Mastery slide |
-| DAT Manager Skills Coaching Session #2 transcript | `1JSd-Lc-uY8qPeloukD0TzQV1_NNOg5Sy` | Source asset | Live demonstration of dual-layer Five-Step Coaching |
+| Client A Manager Workshop — 1:1 Meetings deck | Private (client source) | Source asset | Six 1:1 Objectives, Three Principles, Autonomy & Mastery slide |
+| Client A Manager Skills Coaching Session #2 transcript | Private (client source) | Source asset | Live demonstration of dual-layer Five-Step Coaching |
 | Data-Driven Coaching WGLL deck (Mar 2024) | `1D1zVZKQKjTqCQybFjOSzG-zmkyX4KQEeO872b6EKBWQ` | Source asset | TASK framework origin |
 | Data-Driven Coaching PDF (May 2025) | `1qS_CX3c5XA2yTaYEbdke654lcgX5bilc` | Source asset | TASK + Leading Indicators 4×4 + 16 metric cards |
-| LP TASK Manager Measurement Framework xlsx | LP Exercise file | Source asset | Canonical TASK framework — replaces REKS |
+| Client E TASK Manager Measurement Framework xlsx | Client E exercise file | Source asset | Canonical TASK framework — replaces REKS |
 | `methodology/core-six-manager-responsibilities.md` | Brief Section II | 🆕 Build from source | Manager Layer foundation |
 | `methodology/three-principles-secure-attachment.md` | Brief Section IV | 🆕 Build from source | Bowlby-derived attachment principles |
 | `methodology/champions-code-seven-elements.md` | Manager Mastery Bootcamp Session 1 + Champion's Code canonical doc | ✅ Built (Apr 2026) | 7-element culture framework: Fielding the Right Team / Know Your Numbers / Coaching / Practice / Collaboration / Continuous Learning / Celebration + Leadership Foundation. ~2,230 words |
-| `methodology/task-coaching-diagnostic.md` | Brief Section IX (v2) + LP TASK xlsx + Data-Driven Coaching PDF | ✅ Built (Apr 2026) | Target / Activities (Key Sales Moments) / Skill (Practiced + Quality) / Knowledge (3 P's). Replaces REKS as canonical Dana measurement framework. ~1,531 words |
+| `methodology/task-coaching-diagnostic.md` | Brief Section IX (v2) + Client E TASK xlsx + Data-Driven Coaching PDF | ✅ Built (Apr 2026) | Target / Activities (Key Sales Moments) / Skill (Practiced + Quality) / Knowledge (3 P's). Replaces REKS as canonical Dana measurement framework. ~1,531 words |
 | `methodology/managing-to-metrics-library.md` | Data-Driven Coaching PDF May 2025 | ✅ Built (Apr 2026) | 16 metric cards (Pipeline / Activity / Conversion / Deal Quality) each mapped to TASK level + Champion's Code element. ~2,341 words |
-| `methodology/five-step-coaching-conversation.md` | Brief Section III + IX (v2) + DAT Manager Workshop deck + transcript | ✅ Built (Apr 2026) | Dual-layer: MI macro (curiosity → data → diagnose → co-create → commit) + Autonomy & Mastery micro (5 questions inside Steps 3-4) + Reframe variant. ~2,036 words |
-| `methodology/60-min-1on1-structure.md` | Brief Section X (v2) + DAT 1:1 Meetings deck | ✅ Built (Apr 2026) | Six Objectives, segmented agenda, monthly rotation + quarterly emphasis overlay, cancellation protocol. ~1,693 words |
+| `methodology/five-step-coaching-conversation.md` | Brief Section III + IX (v2) + Client A Manager Workshop deck + transcript | ✅ Built (Apr 2026) | Dual-layer: MI macro (curiosity → data → diagnose → co-create → commit) + Autonomy & Mastery micro (5 questions inside Steps 3-4) + Reframe variant. ~2,036 words |
+| `methodology/60-min-1on1-structure.md` | Brief Section X (v2) + Client A 1:1 Meetings deck | ✅ Built (Apr 2026) | Six Objectives, segmented agenda, monthly rotation + quarterly emphasis overlay, cancellation protocol. ~1,693 words |
 | `methodology/forecast-triangulation-method.md` | Forecasting deep dive Section 1.3 | ✅ Built (Apr 2026) | Three-source triangulation: AI confidence × MEDDPICC/SPICED × manager intuition. ~720 words |
 | `methodology/bi-monthly-forecast-cadence.md` | Forecasting deep dive Section 1.4 | ✅ Built (Apr 2026) | The contrarian position — why weekly forecast calls fail; BOM 90-min + Mid-Month 45-min; 15-20% accuracy improvement claim. ~1,353 words |
 | `methodology/operating-rhythm.md` *(v1.1 — deferred)* | Brief Section VI (v2) + Rockefeller Rhythm Gamma deck + Sales Meeting Cadence Framework Drive doc + Bootcamp Session 5 | 🆕 Build from source | Three Pillars (Priorities / Data / Rhythm) × Four Cadences (Daily / Weekly / Monthly / Quarterly); Diagnose & Treat principle; Pipeline Theater vs. Pipeline Surgery. **Deferred to v1.1 due to scope.** |
@@ -246,13 +246,13 @@ These ship in `tools/case-studies/` as standalone markdown files.
 
 | Case Study | Status | Target | Notes |
 |---|---|---|---|
-| CirrusLED | Existing materials | ⚠️ Needs port | Headline: 12% → 28% win rate. Multiple decks and analyses exist. |
-| DAT Solutions | Existing materials | ⚠️ Needs port | Headline: 4.5% conversion vs 15% benchmark = $2.8M opportunity gap |
-| CEATI | Existing materials | ⚠️ Needs port | Headline: Time-to-productivity cut from 4-6 months to 8 weeks |
-| Element 451 | Existing materials | ⚠️ Needs port | Headline: 83% of won deals had champions vs 17% of lost; 25% of pipeline misqualified |
-| CM Labs | Existing materials | ⚠️ Needs port | Hunter (BDR manager) running AI-powered coaching independently — capability transfer proof |
-| Caregility (LIVE) | In-engagement | 🔒 Paid only initially | Drive ID: `1Ldp9U56zXvUFynVhWeTVc0kxVUWL8xu4Rt-TangJnH8`. Becomes Article 11 case study when shippable. |
-| Abre | Existing materials | ⚠️ Needs port | Mentioned in QuickWin Library cross-references |
+| Client C | Existing materials | ⚠️ Needs port | Headline: 12% → 28% win rate. Multiple decks and analyses exist. |
+| Client A | Existing materials | ⚠️ Needs port | Headline: 4.5% conversion vs 15% benchmark = $2.8M opportunity gap |
+| Client D | Existing materials | ⚠️ Needs port | Headline: Time-to-productivity cut from 4-6 months to 8 weeks |
+| Client H | Existing materials | ⚠️ Needs port | Headline: 83% of won deals had champions vs 17% of lost; 25% of pipeline misqualified |
+| Client F | Existing materials | ⚠️ Needs port | The client's BDR manager running AI-powered coaching independently — capability transfer proof |
+| Client B (live engagement) | In-engagement | 🔒 Paid only initially | Becomes Article 11 case study when shippable. |
+| Client G | Existing materials | ⚠️ Needs port | Mentioned in QuickWin Library cross-references |
 | Schwalbe & Partners | Existing materials | Maybe — fractional-relevant | $4,200/month manual cost vs. $20/month tool |
 | DMJ Studios (David Jasse) | Existing materials | Maybe — fractional-relevant | $25K avg deal size; outreach automation |
 | Financial Services (CS) | Existing materials | ⚠️ Needs port | Engagement plan completion 50% → 85%; at-risk accounts identified 60 days earlier |
@@ -369,7 +369,7 @@ Manager Layer is structured as three concentric concepts — **Core Six (what)**
 | New skills (Setup + Manager v1.0 + Leader) | 9 | 18-23 hr |
 | Methodology files | 22 (8 new manager-specific) | 12-18 hr |
 | Build guides (G1-G6) | 6 | 3 hr |
-| Case studies | 6-7 (excluding Caregility) | 5-7 hr |
+| Case studies | 6-7 (excluding Client B) | 5-7 hr |
 | Repo infrastructure | All (incl. manifest, install scripts, bundles) | 21-30 hr |
 | Articles 1, 11 (launch-critical) | 2 | 6-10 hr |
 | **v1.0 total** | **~80-110 assets** | **~89-122 hr focused work** |
@@ -383,7 +383,7 @@ v1.0 launch is 2-2.5 weeks of focused effort, or 5-6 weeks at part-time pace alo
 | Manager Layer v1.1 skills (Bots #1, #6, #7, #8 + Friday Skill Workshop) | 5 | 10-13 hr |
 | Adoption Layer skills | 5 | 10 hr |
 | Articles 2-10 | 9 | 27-45 hr |
-| Caregility case study | 1 (when shippable) | 1-2 hr |
+| Client B case study | 1 (when shippable) | 1-2 hr |
 | Iteration based on launch feedback | TBD | TBD |
 
 **v1.1 total:** ~25 assets, ~48-70 hr
@@ -436,7 +436,7 @@ For clarity, here's what stays out:
 | Calculators that work better as web apps (A1-A3, A6, P6) | Wrong format for SKILL.md |
 | Sales Commission Calculator (P7) | Outside core OS methodology |
 | Champion's Code Comprehensive Diagnostic | Paid engagement |
-| Caregility case study (until shippable) | Live engagement |
+| Client B case study (until shippable) | Live engagement |
 
 ---
 
@@ -478,6 +478,6 @@ That's a 7-week intensive build to launch. At 50% capacity (other Dana operation
 
 ### Deferred phases
 
-**v1.1 (Q3 2026):** Manager Layer Bots #1, #6, #7, #8 + Friday Skill Workshop orchestrator + Adoption Layer (5 skills) + Articles 2-10 + Caregility case study
+**v1.1 (Q3 2026):** Manager Layer Bots #1, #6, #7, #8 + Friday Skill Workshop orchestrator + Adoption Layer (5 skills) + Articles 2-10 + Client B case study
 
 **v1.2 (Q4 2026):** Manager Layer Operating Rhythm orchestrators — `monday-team-meeting-prep`, `mid-month-checkpoint`, `qbr-prep`
