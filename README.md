@@ -83,4 +83,4 @@ Want this tailored to your team by a human? Dana Consulting runs a short sales d
 
 ## License
 
-[MIT](LICENSE). Built by [Dana Consulting](https://dana-consulting.com).
+[MIT](LICENSE). Built by [Dana Consulting](https://dana-consulting.com). [Privacy](PRIVACY.md).
