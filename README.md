@@ -2,7 +2,7 @@
 
 A free, open-source sales operating system. It puts one sales method behind every role on a B2B sales team, as AI skills that work from your own pipeline, calls, and calendar.
 
-The OS is organized by role. Each role gets its own set of skills, and every skill reads the same setup, so all of them work from the same picture of your company, buyers, and sales process. Manager skills are live now. Leader skills have started. Rep and RevOps skills come next. One install gets every skill released so far.
+The OS is organized by role. Each role gets its own set of skills, and every skill reads the same setup, so all of them work from the same picture of your company, buyers, and sales process. Manager skills are live now. Leader and rep skills have started. RevOps skills come next. One install gets every skill released so far.
 
 Every skill follows one rule: **verified, not vibes.** When the evidence isn't there, the skill asks for it instead of guessing.
 
@@ -13,7 +13,7 @@ Every skill follows one rule: **verified, not vibes.** When the evidence isn't t
 | **Set up the OS** | Every role. Run it first. | Live | 1 |
 | **Manager** | Frontline sales managers | Live | 10 |
 | **Leader** | CROs and VPs of Sales | Started | 1 |
-| **Rep** | AEs, SDRs, and CSMs | Next | Being built |
+| **Rep** | AEs, SDRs, and CSMs | Started | 1 |
 | **RevOps** | Heads of RevOps | Planned | Planned |
 
 ## Set up the OS (every role)
@@ -61,9 +61,15 @@ Most coaching starts with whatever felt wrong on the last call a manager heard. 
 
 Planned next for leaders: go-to-market strategy, target setting, forecast reconciliation, capacity planning, and board narrative.
 
+## Rep skills (started)
+
+| Skill | What it does | Try asking |
+|---|---|---|
+| **Proposal generator** | Turns one deal's calls, emails and notes into a proposal in the buyer's own words, with a source for every quote, number and promise, and a plan for the proposal meeting. | "Write the proposal for this deal" |
+
 ## Coming next: Rep and RevOps
 
-- **Rep** (AEs, SDRs, and CSMs): prospecting, discovery, demo, solutioning, business case, proposal and negotiation, and close and handoff.
+- **Rep** (AEs, SDRs, and CSMs): prospecting, discovery, demo, solutioning, business case, negotiation and contracts, and close and handoff.
 - **RevOps** (Heads of RevOps): CRM data quality, lead and account scoring, quota and territory design, tech stack review, and AI change management.
 
 Planned roles and skills describe the roadmap. Scope and order may change. Everything is built in public in this repository: click **Watch** at the top of this page to follow along.
@@ -94,7 +100,7 @@ claude plugin marketplace add superintelligentsales/superintelligent-sales-os
 claude plugin install superintelligent-sales-os@superintelligent-sales
 ```
 
-To check that it worked, run `claude plugin details superintelligent-sales-os`. The list should show `Skills (12)`. Steps for the Claude apps (claude.ai, desktop, and Cowork) are being tested and will be posted here.
+To check that it worked, run `claude plugin details superintelligent-sales-os`. The list should show `Skills (13)`. Steps for the Claude apps (claude.ai, desktop, and Cowork) are being tested and will be posted here.
 
 ## Quick start
 
