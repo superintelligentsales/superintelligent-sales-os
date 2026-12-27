@@ -125,7 +125,7 @@ If both versions are needed, use the same numbers in each.
 Use two or three. Connect each one to an objective the buyer gave.
 
 - **Samples** show what they're buying, such as a report, a dashboard or a launch plan.
-- **Case studies** show the result. Look for the same problem first, then the same industry. If none has the same problem, say so and use a sample.
+- **Case studies** show the result. Look for the same problem first, then the same industry. If none has the same problem, say so and use a sample. Never adjust a case study to fit.
 
 Write case studies in four parts: situation and pain, what was done with them, results, and a quote. Copy results and quotes exactly.
 
@@ -150,7 +150,7 @@ Tell the seller to present it. If it has to go ahead of time, send it the mornin
 
 Then add, from the record:
 
-- **Who has to be there:** the champion, the person who controls the money, and whoever signs
+- **Who has to be there:** the champion, the person who controls the money, and whoever signs. Say who might not come.
 - **Likely questions:** one or two for each person, with a suggested answer
 - **Ideal next step:** a yes, and a date for their comments on the contract
 - **Acceptable next step:** a short list of changes, with an owner and a date for each
@@ -165,12 +165,13 @@ Fix every "no" before you show the draft.
 
 1. Does every quote, number, promise and statement about the buyer have a speaker and a date?
 2. Is every number the latest one the buyer confirmed?
-3. Does the price appear with the value next to it?
+3. Does the price appear with the value next to it, and is the value greater?
 4. Does each item in part 4 connect to a need someone stated?
 5. Is each stakeholder's main concern answered somewhere?
 6. Are private comments and other customers' names left out?
 7. Is every open item marked **[CONFIRM WITH BUYER]**?
 8. Are the seven parts in order, and does the length fit the version?
+9. Has the champion already heard everything in the draft?
 
 ## Customization
 
