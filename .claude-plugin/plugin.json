@@ -25,6 +25,7 @@
   ],
   "skills": [
     "./skills/rep/customization-onboarding",
+    "./skills/rep/proposal-negotiation-suite/sub-skills/proposal-generator",
     "./skills/manager/coaching-suite/sub-skills/task-diagnostic",
     "./skills/manager/coaching-suite/sub-skills/development-plan-generator",
     "./skills/manager/coaching-suite/sub-skills/five-step-coaching-conversation",
