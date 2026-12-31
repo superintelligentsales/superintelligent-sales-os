@@ -12,7 +12,7 @@ Every skill follows one rule: **verified, not vibes.** When the evidence isn't t
 |---|---|---|---|
 | **Set up the OS** | Every role. Run it first. | Live | 1 |
 | **Manager** | Frontline sales managers | Live | 10 |
-| **Leader** | CROs and VPs of Sales | Started | 1 |
+| **Leader** | CROs and VPs of Sales | Started | 2 |
 | **Rep** | AEs, SDRs, and CSMs | Next | Being built |
 | **RevOps** | Heads of RevOps | Planned | Planned |
 
@@ -58,6 +58,7 @@ Most coaching starts with whatever felt wrong on the last call a manager heard. 
 | Skill | What it does | Try asking |
 |---|---|---|
 | **Funnel check** | Calculates each stage's conversion rate from your own numbers, compares it with cited benchmarks, and ranks the top three revenue issues in dollars. | "Where is my funnel leaking?" |
+| **Sage change coach** | Coaches a midmarket company through adopting AI tools and new processes: checks a change brief, builds a change plan, diagnoses stalled adoption, and writes the sponsor updates, scripts and emails. | "Adoption is stalling. What do I do?" |
 
 Planned next for leaders: go-to-market strategy, target setting, forecast reconciliation, capacity planning, and board narrative.
 
@@ -94,7 +95,7 @@ claude plugin marketplace add superintelligentsales/superintelligent-sales-os
 claude plugin install superintelligent-sales-os@superintelligent-sales
 ```
 
-To check that it worked, run `claude plugin details superintelligent-sales-os`. The list should show `Skills (12)`. Steps for the Claude apps (claude.ai, desktop, and Cowork) are being tested and will be posted here.
+To check that it worked, run `claude plugin details superintelligent-sales-os`. The list should show `Skills (13)`. Steps for the Claude apps (claude.ai, desktop, and Cowork) are being tested and will be posted here.
 
 ## Quick start
 

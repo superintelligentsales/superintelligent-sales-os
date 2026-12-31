@@ -2,7 +2,7 @@
   "name": "superintelligent-sales-os",
   "displayName": "Superintelligent Sales OS",
   "version": "0.1.0",
-  "description": "Open-source sales operating system: customization onboarding plus manager coaching, operating rhythm and forecast skills grounded in the TASK diagnostic, an evidence-based SPICED and MEDDPICC deal review, and a cited-benchmark funnel check.",
+  "description": "Open-source sales operating system: customization onboarding plus manager coaching, operating rhythm and forecast skills grounded in the TASK diagnostic, an evidence-based SPICED and MEDDPICC deal review, a cited-benchmark funnel check, and a change management coach for AI adoption.",
   "author": {
     "name": "Dana Consulting",
     "url": "https://dana-consulting.com"
@@ -35,6 +35,7 @@
     "./skills/manager/operating-rhythm-suite/sub-skills/weekly-1on1-prep",
     "./skills/manager/forecast-suite/sub-skills/forecast-triangulation",
     "./skills/manager/forecast-suite/sub-skills/deal-review",
-    "./skills/leader/funnel-diagnostic-lite"
+    "./skills/leader/funnel-diagnostic-lite",
+    "./skills/leader/sage-change-coach"
   ]
 }
